@@ -1,0 +1,298 @@
+HTTP/1.1 500 Internal Server Error
+Host: localhost:8000
+Connection: close
+X-Powered-By: PHP/8.3.30
+Cache-Control: no-cache, private
+Date: Wed, 01 Apr 2026 19:34:07 GMT
+Content-Type: application/json
+Access-Control-Allow-Origin: *
+
+{
+    "message": "Class \"App\\Models\\Model\" not found",
+    "exception": "Error",
+    "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\app\\Models\\Category.php",
+    "line": 11,
+    "trace": [
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\composer\\ClassLoader.php",
+            "line": 576,
+            "function": "include"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\composer\\ClassLoader.php",
+            "line": 427,
+            "function": "Composer\\Autoload\\{closure}"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\app\\Http\\Controllers\\Api\\CategoryController.php",
+            "line": 21,
+            "function": "loadClass",
+            "class": "Composer\\Autoload\\ClassLoader",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php",
+            "line": 46,
+            "function": "index",
+            "class": "App\\Http\\Controllers\\Api\\CategoryController",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php",
+            "line": 269,
+            "function": "dispatch",
+            "class": "Illuminate\\Routing\\ControllerDispatcher",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php",
+            "line": 215,
+            "function": "runController",
+            "class": "Illuminate\\Routing\\Route",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 822,
+            "function": "run",
+            "class": "Illuminate\\Routing\\Route",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 180,
+            "function": "Illuminate\\Routing\\{closure}",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php",
+            "line": 52,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Routing\\Middleware\\SubstituteBindings",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 821,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 800,
+            "function": "runRouteWithinStack",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 764,
+            "function": "runRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+            "line": 753,
+            "function": "dispatchToRoute",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 200,
+            "function": "dispatch",
+            "class": "Illuminate\\Routing\\Router",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 180,
+            "function": "Illuminate\\Foundation\\Http\\{closure}",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php",
+            "line": 31,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+            "line": 21,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php",
+            "line": 51,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php",
+            "line": 27,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php",
+            "line": 109,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php",
+            "line": 74,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\HandleCors",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php",
+            "line": 58,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php",
+            "line": 22,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php",
+            "line": 28,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 219,
+            "function": "handle",
+            "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+            "line": 137,
+            "function": "Illuminate\\Pipeline\\{closure}",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 175,
+            "function": "then",
+            "class": "Illuminate\\Pipeline\\Pipeline",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+            "line": 144,
+            "function": "sendRequestThroughRouter",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php",
+            "line": 1220,
+            "function": "handle",
+            "class": "Illuminate\\Foundation\\Http\\Kernel",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\public\\index.php",
+            "line": 20,
+            "function": "handleRequest",
+            "class": "Illuminate\\Foundation\\Application",
+            "type": "->"
+        },
+        {
+            "file": "C:\\Users\\enigma\\Desktop\\programming-projects\\web\\full-stack\\laravel_vuejs\\ecommerce_furniture_hardware_02\\ecommerce_api\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php",
+            "line": 23,
+            "function": "require_once"
+        }
+    ]
+}

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* WordPress Light Mode Palette */
+    --background: #f0f0f1;
+    --foreground: #1d2327;
+    --card: #ffffff;
+    --card-foreground: #1d2327;
+    --border: #dcdcde;
+    --muted: #f6f7f7;
+    --muted-foreground: #646970;
+    --accent: #2271b1;
+    --accent-foreground: #ffffff;
+    
+    /* Persistent Sidebar (Dark) */
+    --sidebar-bg: #1d2327;
+    --sidebar-foreground: #a7aaad;
+    --sidebar-active: #ffffff;
+    --sidebar-active-bg: #2271b1;
+    --sidebar-hover: #2c3338;
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-color-app;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    @apply antialiased;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-app-bg: var(--background);
+  --color-app-foreground: var(--foreground);
+  --color-app-card: var(--card);
+  --color-app-border: var(--border);
+  --color-app-accent: var(--accent);
+  
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-active-bg: var(--sidebar-active-bg);
+  --color-sidebar-hover: var(--sidebar-hover);
+}
+
+/* Glassmorphism overrides for Light/Dark Mode */
+.glass {
+  background-color: var(--card);
+  border-color: var(--border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.dark .glass {
+  backdrop-blur: 16px;
+  box-shadow: none;
+}
+
+/* Standard WordPress-style Select */
+select {
+  @apply bg-white border border-app-border rounded-lg px-3 py-1.5 text-xs font-medium text-app-foreground focus:ring-1 focus:ring-app-accent outline-none appearance-none cursor-pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23646970'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.5rem center;
+  background-size: 1rem;
+  padding-right: 2rem;
+}
+
+select option {
+  background: #ffffff;
+  color: #1d2327;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

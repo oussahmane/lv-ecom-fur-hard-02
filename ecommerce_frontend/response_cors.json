@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Host: localhost:8000
+Connection: close
+X-Powered-By: PHP/8.3.30
+Cache-Control: no-cache, private
+Date: Wed, 01 Apr 2026 19:37:59 GMT
+Content-Type: application/json
+Access-Control-Allow-Origin: http://localhost:5173
+Access-Control-Allow-Credentials: true
+
+{"data":[{"id":1,"name":"Cabinet Hinges","slug":"cabinet-hinges","image_url":null,"parent_id":null,"children":[]},{"id":2,"name":"Drawer Slides","slug":"drawer-slides","image_url":null,"parent_id":null,"children":[]},{"id":3,"name":"Handles & Pulls","slug":"handles-pulls","image_url":null,"parent_id":null,"children":[]},{"id":4,"name":"Shelving Systems","slug":"shelving-systems","image_url":null,"parent_id":null,"children":[]}]}
